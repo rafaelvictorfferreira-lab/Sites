@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Artists Collection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎸 Rock Artists Collection</h1>
+            <p>Discover and collect your favorite rock artists</p>
+        </header>
+
+        <div class="add-artist-section">
+            <h2>Add a New Artist</h2>
+            <form id="artistForm">
+                <div class="form-group">
+                    <label for="artistName">Artist Name:</label>
+                    <input type="text" id="artistName" placeholder="e.g., The Beatles" required>
+                </div>
+                <div class="form-group">
+                    <label for="genre">Genre:</label>
+                    <input type="text" id="genre" placeholder="e.g., Classic Rock" required>
+                </div>
+                <div class="form-group">
+                    <label for="yearFormed">Year Formed:</label>
+                    <input type="number" id="yearFormed" placeholder="e.g., 1960" required>
+                </div>
+                <div class="form-group">
+                    <label for="country">Country:</label>
+                    <input type="text" id="country" placeholder="e.g., United Kingdom" required>
+                </div>
+                <button type="submit" class="btn">Add Artist</button>
+            </form>
+        </div>
+
+        <div class="artists-section">
+            <h2>Artists (<span id="count">0</span>)</h2>
+            <div id="artistsList" class="artists-grid">
+                <p class="no-artists">No artists added yet. Start collecting!</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
